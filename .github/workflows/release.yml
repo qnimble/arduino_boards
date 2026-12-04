@@ -69,6 +69,7 @@ jobs:
           fi
 
           gh release create "${{ env.VERSION }}" \
+            --target "${{ github.sha }}" \
             --title "${{ env.VERSION }}" \
             --notes "Release ${{ env.VERSION }} of qNimble Board Libraries for Arduino" \
             $prerelease_flag
