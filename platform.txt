@@ -1,5 +1,5 @@
 name=qNimble
-version=2.5.3+beta3
+version=2.6.0
 rewriting=disabled
 
 compiler.path={runtime.tools.arm-none-eabi-gcc.path}/bin/
